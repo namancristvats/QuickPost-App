@@ -1,2 +1,20 @@
-# QuickPost-App
-A simple CRUD-style post app built using HTML, CSS and JavaScript.
+# QuickPost 📝
+
+QuickPost is a simple post management web app where users can create and delete posts instantly.  
+This project is made using **HTML, CSS, and JavaScript** and focuses on DOM manipulation and basic CRUD functionality.
+
+---
+
+## 🚀 Features
+- ✅ Create a post (title + description)
+- ✅ Display posts dynamically on the page
+- ✅ Delete posts instantly
+- ✅ Clean UI with responsive design
+
+---
+
+## 🛠️ Tech Stack
+- HTML5
+- CSS3
+- JavaScript (DOM Manipulation)
+

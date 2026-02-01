@@ -1,0 +1,101 @@
+body{
+    background-color:aliceblue;
+}
+h1{
+    text-align: center;
+}
+#formPost{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+input[type="text"],textarea{
+    width:200px;
+    padding:10px;
+    margin:0px;
+    border:1px solid black;
+    border-radius: 5px;
+}
+button{
+    width:100px;
+    cursor: pointer;
+    border-radius: 5px;
+    color:white;
+    background-color: rgb(26, 26, 225);
+}
+button:hover{
+    background-color: darkblue;
+}
+li{
+    list-style-type: none;
+    width:80%;
+}
+
+/* Posts list container */
+#postsList{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    align-items:center;
+    padding:0;
+    margin-top:20px;
+}
+
+/* Individual post card */
+#postsList li{
+    background: #ffffff;
+    color: #222;
+    width: 80%;
+    padding: 14px 16px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(20,30,50,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+#postsList li:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(20,30,50,0.12);
+}
+
+/* Post text */
+.post-content{
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+    max-width: calc(100% - 120px);
+}
+
+.post-content h3{
+    margin:0;
+    font-size:1rem;
+    font-weight:700;
+    color:#0f172a;
+}
+.post-content p{
+    margin:0;
+    color:#475569;
+    font-size:0.95rem;
+}
+
+/* Delete button styling */
+.delete-btn{
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.delete-btn:hover{ background: #dc2626; }
+
+/* Make small screens look better */
+@media (max-width:600px){
+    #formPost{ flex-direction: column; gap:8px; align-items:center; }
+    input[type="text"], textarea{ width: 90%; }
+    #postsList li{ width: 92%; flex-direction: column; align-items:flex-start; gap:8px; }
+}
