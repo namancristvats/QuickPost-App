@@ -24,6 +24,8 @@ This project is made using **HTML, CSS, and JavaScript** and focuses on DOM mani
 - `index.js` – functionality (DOM manipulation)
 
 ---
+## 🌍 Live Demo
+https://namancristvats.github.io/QuickPost-App/
 
 ## 📌 Author
 **Naman**
