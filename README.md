@@ -18,3 +18,12 @@ This project is made using **HTML, CSS, and JavaScript** and focuses on DOM mani
 - CSS3
 - JavaScript (DOM Manipulation)
 
+## 📂 Files
+- `index.html` – UI structure
+- `style.css` – styling
+- `index.js` – functionality (DOM manipulation)
+
+---
+
+## 📌 Author
+**Naman**
